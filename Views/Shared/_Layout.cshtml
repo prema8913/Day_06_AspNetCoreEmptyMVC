@@ -1,0 +1,26 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title>@ViewData["Title"] - My MVC App</title>
+    <link rel="stylesheet" href="~/css/site.css" />
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="/Department/Index">Home</a> |
+            <a href="/Department/GetDepartment">Get Department</a> |
+            <a href="/Department/GetDeptById/1">Get Dept By Id (HR)</a>
+        </nav>
+    </header>
+
+    <main>
+        @RenderBody()
+    </main>
+
+    <footer>
+        <hr />
+        <p>&copy; 2025 - My MVC App</p>
+    </footer>
+</body>
+</html>
